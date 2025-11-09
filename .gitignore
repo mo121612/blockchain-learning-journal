@@ -1,0 +1,33 @@
+# Node modules
+/node_modules
+
+# Compilation output
+/dist
+
+# pnpm deploy output
+/bundle
+
+# Hardhat Build Artifacts
+/artifacts
+
+# Hardhat compilation (v2) support directory
+/cache
+
+# Typechain output
+/types
+/typechain-types/
+
+# Hardhat coverage reports
+/coverage
+
+# Environment variables and logs
+.env
+*.log
+
+# Generated JS files from TS (if any)
+scripts-js/
+dist/
+
+# System files
+.DS_Store
+*.swp
